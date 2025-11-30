@@ -1,0 +1,28 @@
+:root{
+  --navy:#0b486b;
+  --teal:#17a2b8;
+  --bg:#ffffff;
+  --muted:#666;
+}
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:#123;line-height:1.5}
+.container{max-width:960px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:64px;width:64px;object-fit:contain}
+.brand-text h1{margin:0;color:var(--navy);font-size:20px;letter-spacing:1px}
+.sub{margin:0;color:var(--teal);font-size:12px}
+.nav a{margin-left:14px;color:#0b486b;text-decoration:none;font-weight:600}
+.hero{background:linear-gradient(90deg, #e8f7fb, #fff);padding:40px 0;text-align:center}
+.hero h2{font-size:28px;margin:8px 0;color:var(--navy)}
+.hero p{color:var(--muted);max-width:700px;margin:0 auto 18px}
+.cta{background:var(--teal);color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none}
+.section{padding:28px 0;border-bottom:1px solid #f0f0f0}
+.services-list{list-style:none;padding:0;margin:0}
+.services-list li{padding:10px 0;border-left:4px solid var(--teal);padding-left:12px;margin-bottom:8px}
+.contact-section form{max-width:480px}
+.contact-section input,.contact-section textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #ddd;border-radius:6px}
+.contact-section button{background:var(--navy);color:#fff;padding:10px 14px;border:none;border-radius:6px}
+.site-footer{background:#0b486b;color:#fff;padding:20px 0;text-align:center;margin-top:20px}
+.status{color:green;margin-top:8px}
